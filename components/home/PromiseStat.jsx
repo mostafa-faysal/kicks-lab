@@ -1,3 +1,3 @@
-export default function PromiseStat({ big, text }) {
-  return <div className="py-2 md:px-8 md:first:pl-0"><b className="block text-4xl font-semibold tracking-tight">{big}</b><span className="text-sm text-base-content/60">{text}</span></div>;
+export default function PromiseStat({ title, text }) {
+  return <div><b className="mb-1 block font-medium">{title}</b><p className="text-sm text-base-content/60">{text}</p></div>;
 }

@@ -1,7 +1,5 @@
 import ShopView from "@/components/shop/ShopView";
 
-export const metadata = { title: "Shop | Kicks Lab (concept demo)" };
+export const metadata = { title: "Shop | Kicks Lab" };
 
-export default function ShopPage() {
-  return <ShopView />;
-}
+export default function ShopPage() { return <ShopView />; }

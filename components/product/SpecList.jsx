@@ -1,4 +1,4 @@
-const SPECS = [["Upper", "Recycled knit"], ["Sole", "Natural rubber"], ["Weight", "260 g"], ["Returns", "14 days"]];
+const SPECS = [["Upper", "Recycled knit"], ["Sole", "Natural rubber"], ["Weight", "260 g"], ["Drop", "8 mm"], ["Returns", "14 days"]];
 
 export default function SpecList() {
   return (

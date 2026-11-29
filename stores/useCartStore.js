@@ -8,7 +8,7 @@ export const useCartStore = create(persist((set) => ({
   open: false,
   setOpen: (open) => set({ open }),
   add: (item) => set((s) => {
-    const found = s.lines.find((l) => l.id === item.id && l.size === item.size);
+    const found = s.lines.find((l) => l.id === item.id && l.size === item.size && l.colour === item.colour);
     const lines = found ? s.lines.map((l) => (l === found ? { ...l, qty: Math.min(5, l.qty + 1) } : l)) : [...s.lines, { ...item, qty: 1 }];
     return { lines, open: true };
   }),

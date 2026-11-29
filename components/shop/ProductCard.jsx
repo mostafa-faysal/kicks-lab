@@ -1,16 +1,18 @@
 import Link from "next/link";
 import ProductImage from "@/components/common/ProductImage";
-import StockBadge from "./StockBadge";
-import { egp } from "@/lib/format";
+import Badge from "./Badge";
+import Price from "./Price";
+import Swatches from "./Swatches";
 
 export default function ProductCard({ product: p }) {
   return (
     <Link href={`/product/${p.id}`} className="group block">
-      <ProductImage id={p.id} name={p.name} className="aspect-[4/5] rounded-xl" />
-      <div className="mt-3 flex flex-col gap-1 sm:flex-row sm:items-start sm:justify-between sm:gap-3">
+      <div className="relative"><ProductImage id={p.id} name={p.name} className="aspect-[4/5] rounded-xl" /><Badge label={p.stock === 0 ? "" : p.badge} /></div>
+      <div className="mt-3 flex items-start justify-between gap-3">
         <div><b className="block font-medium">{p.name}</b><span className="text-sm text-base-content/55">{p.category}</span></div>
-        <div className="whitespace-nowrap sm:text-right"><span className="block font-medium">{egp(p.price)}</span><StockBadge stock={p.stock} /></div>
+        <Price product={p} className="whitespace-nowrap text-right font-medium" />
       </div>
+      <div className="mt-2"><Swatches colors={p.colors} /></div>
     </Link>
   );
 }
