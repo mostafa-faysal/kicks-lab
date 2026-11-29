@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@plugin "daisyui" { themes: false; }
+
+/* Custom DaisyUI theme: quiet minimal. White and warm grey, ink text, one forest-green accent. */
+@plugin "daisyui/theme" {
+  name: "kicks";
+  default: true;
+  color-scheme: light;
+  --color-base-100: #ffffff;
+  --color-base-200: #f3f3f1;
+  --color-base-300: #e3e3df;
+  --color-base-content: #141414;
+  --color-primary: #141414;
+  --color-primary-content: #ffffff;
+  --color-secondary: #2f5d50;
+  --color-secondary-content: #ffffff;
+  --color-accent: #2f5d50;
+  --color-accent-content: #ffffff;
+  --color-neutral: #141414;
+  --color-neutral-content: #f3f3f1;
+  --color-info: #4a6a8a;
+  --color-success: #2f7d4f;
+  --color-warning: #b7791f;
+  --color-error: #b3382c;
+  --radius-selector: 999px;
+  --radius-field: 0.5rem;
+  --radius-box: 0.75rem;
+  --border: 1px;
+}
+
+@theme {
+  --font-display: "Helvetica Neue", "Segoe UI", Inter, system-ui, sans-serif;
+}
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes drift { from { transform: scale(1.04); } to { transform: scale(1.12); } }
+
+body { font-family: var(--font-display); font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
