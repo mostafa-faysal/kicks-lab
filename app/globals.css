@@ -35,3 +35,5 @@
 @keyframes drift { from { transform: scale(1.04); } to { transform: scale(1.12); } }
 
 body { font-family: var(--font-display); font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+
+html, body { overflow-x: clip; max-width: 100%; }
